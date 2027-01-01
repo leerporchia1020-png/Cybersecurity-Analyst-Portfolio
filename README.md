@@ -1,43 +1,38 @@
 # Cybersecurity Analyst Portfolio
 
-Welcome to my cybersecurity portfolio!
-
-I am an aspiring Cybersecurity Analyst with hands-on experience in security analysis, network traffic investigation, Windows event log analysis, and web application security.
-
-I hold the CompTIA Security+ (SYO-701) certification and the Google Cybersecurity Professional Certificate. i use hands-on labs and independent projects to develop and demonstrate practical cybersecurity skills.
-
-## Areas of Focus
-
-- Security Operations and Analysis
-- Windows Security Event Log Analysis
-- Network Traffic Analysis
-- Vulnerability Assessment
-- Web Application Security
-- Governance, Risk, and Compliance (GRC)
-- Security Controls and Risk Management
+Welcome to my cybersecurity portfolio. This repository showcases my cybersecurity training, coursework, hands-on labs, and independent projects as i continue developing my technical and security analysis skills.
 
 ## Certifications
 
-- CompTIA Security+ (SY0-701)
-- Google Cybersecurity Professional Certificate
+- **CompTIA Security+** - SY0-701
+- **Google Cybersecurity Professional Certificate** -Google/Coursera
 
- ## Hands-On Experience
+## Technical Areas of Focus
 
- - TryHackMe cybersecurity labs
- - Windows Event Log investigations
- - Wireshark Network traffic analysis
- - OWASP web application security exercises
+- Cybersecurity fundamentals and security principles
+- Security controls and risk management
+- Windows security and event log analysis
+- Network traffic analysis
+- Vulnerability assessment
+- Web application security
+- Incident detection and response
+- Governance, Risk, and Compliance (GRC)
 
-## Projects
+## Portfolio Projects
 
 ### Google Cybersecurity Professional Certificate
-Projects completed through the Google Cybersecurity Professional Certificate Program.
+Coursework and projects completed during the Google Cybersecurity Professional Certificate Program.
+- Control Categories - Identifying and classifying administrative, technical, and physical security controls.
 
-### TryHackMe Hands-On Labs
-Practical cybersecurity exercises and investigations.
+## TryHackMe Hands-On Labs
+
+Practical cybersecurity exercises covering:
+ - Windows Event Log Analysis
+ - Wireshark and Network traffic Analysis
+ - OWASP and Web Application Security
 
 ### Independent Cybersecurity Projects
-Self-directed projects demonstrating cybersecurity analysis and problem-solving.
+Additional cybersecurity projects and practical exercises developed independently.
 
 ## Tools and Technologies
 
@@ -46,8 +41,11 @@ Self-directed projects demonstrating cybersecurity analysis and problem-solving.
 - PowerShell
 - Linux
 - GitHub
-- NIST Cybersecurity Framework
+- NIST Cybersecurity Framework (CSF)
 
-## Career Interest
+## Career Interests
 
-Cybersecurity Analyst | Information Security | GRC | Risk Management
+Cybersecurity Analyst | Security Analysis | Governance, Risk, and Compliance | Cloud Security
+
+
+Thank you for visiting my portfolio.
